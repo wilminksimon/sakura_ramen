@@ -1,0 +1,437 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Raleway", sans-serif;
+    margin: 0 auto;
+}
+
+.top-area {
+    height: 100vh;
+    background-image: url(./img/1_hero/JPG/hero_bg.jpg);
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+h1 {
+    font-size: 96px;
+    font-weight: bold;
+    color: white;
+    margin: 0;
+    text-align: center;
+}
+
+span {
+    font-size: 24px;
+    color: white;
+}
+
+.hero {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    height: 112px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 160px;
+}
+
+.margin-left {
+    margin-left: 40px;
+}
+
+.tel {
+    background-color: #9f0908;
+    border: 2px solid;
+    border-radius: 12px;
+    padding: 6px 13px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.tel:hover {
+    background-color: #800505;
+}
+
+.phone {
+    width: 20px;
+    height: 20px;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #cfcfcf
+}
+
+.logo {
+    width: 64px;
+    height: 64px;
+}
+
+
+.menu {
+    font-size: 24px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+}
+
+p {
+    margin: 0;
+}
+
+h2 {
+    color: #9f0908;
+    margin: 0;
+    font-size: 80px;
+    font-weight: bold;
+}
+
+.how-to-order {
+    padding: 120px 160px;
+    text-align: center;
+    font-family: "Economica", sans-serif;
+    font-size: 56px;
+    font-weight: bold;
+}
+
+.instruction-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+.img-how-to-order {
+    width: 128px;
+    height: 128px;
+}
+
+.order-img-txt {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 64px;
+}
+
+.our-menu {
+    background-image: url(./img/3_section_our_menu/JPG/section_our_menu_bg.jpg);
+    background-size: cover;
+    font-size: 32px;
+}
+
+.our-menu-inlay {
+    padding: 120px 160px;
+}
+
+.menu-img {
+    width: 352px;
+    height: 352px;
+}
+
+.hl-our-menu {
+    text-align: center;
+    margin-bottom: 64px;
+}
+
+.r1 {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.r2 {
+    padding-top: 56px;
+    padding-bottom: 56px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.r3 {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+th {
+    font-size: 56px;
+    font-family: "Economica", sans-serif;
+    text-align: left;
+}
+
+td {
+    color: #675E54;
+    font-weight: bold;
+
+}
+
+tr td:first-child {
+    padding-right: 32px;
+    width: 308px;
+}
+
+.table-left {
+    margin-left: 80px;
+}
+
+.table-right {
+    margin-right: 80px;
+}
+
+
+.find-us {
+    margin-top: 120px;
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+.adress {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: black;
+}
+
+.adress-field {
+    font-size: 24px;
+    margin: 0;
+}
+
+.map-marker {
+    height: 25px;
+    object-fit: contain;
+}
+
+.maps {
+    height: 70vh;
+    margin-top: 64px;
+    width: 100%;
+}
+
+footer {
+    background-color: #0A141E;
+    height: 144px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 160px;
+    padding-right: 160px;
+}
+
+.logo-text {
+    height: 44px;
+}
+
+.logo-no-text {
+    display: none;
+}
+
+.sozial-logo {
+    width: 40px;
+    height: 40px;
+    padding: 5px;
+}
+
+@media (max-width:1280px) {
+    .display-none {
+        display: none;
+    }
+
+    .tablet-side-padding {
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+
+    .menu {
+        font-size: 20px;
+    }
+
+    h1 {
+        font-size: 72px;
+    }
+
+    span {
+        font-size: 20px;
+    }
+
+    .tablet-padding {
+        padding: 96px 24px;
+    }
+
+    h2 {
+        font-size: 64px;
+    }
+
+    p {
+        font-size: 32px;
+    }
+
+    .img-how-to-order {
+        width: 112px;
+        height: 112px;
+    }
+
+    .instruction-container {
+        gap: 8px;
+    }
+
+    .order-img-txt {
+        margin-left: 30px;
+        margin-right: 30px;
+    }
+
+    .hl-our-menu {
+        margin-bottom: 48px;
+    }
+
+    th {
+        font-size: 32px;
+    }
+
+    .our-menu {
+        font-size: 24px;
+    }
+
+    .table-left {
+        margin-left: 24px;
+    }
+
+    .table-right {
+        margin-right: 24px;
+    }
+
+    .r2 {
+        padding-top: 32px;
+        padding-bottom: 32px;
+    }
+
+    th {
+        padding-bottom: 16px;
+    }
+
+    tr {
+        gap: 8px;
+    }
+
+    .find-us {
+        margin-top: 96px;
+    }
+
+    .adress-field {
+        font-size: 20px;
+    }
+
+    .maps {
+        margin-top: 48px;
+    }
+}
+
+@media (max-width: 767px) {
+    .mobile-side-padding {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .hero {
+        height: 64px;
+    }
+
+    .logo {
+        width: 40px;
+        height: 40px;
+    }
+
+    .menu {
+        font-size: 16px;
+    }
+
+    h1 {
+        font-size: 44px;
+    }
+
+    span {
+        font-size: 16px;
+    }
+
+    .mobile-padding {
+        padding: 72px 16px;
+    }
+
+    h2 {
+        font-size: 40px;
+    }
+
+    .order-img-txt {
+        flex-direction: column;
+        margin-left: 0;
+        margin-right: 0;
+        gap: 32px;
+    }
+
+    .r1 {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+        .r2 {
+        flex-direction: column-reverse;
+        gap: 16px;
+    }
+
+        .r3 {
+        flex-direction: column;
+        gap: 24px;
+    }
+
+        .hl-our-menu {
+        margin-bottom: 40px;
+    }
+
+        th {
+        padding-bottom: 8px;
+    }
+
+        .find-us {
+        margin-top: 72px;
+    }
+
+        .adress-field {
+        font-size: 16px;
+    }
+
+        .maps {
+        margin-top: 40px;
+    }
+
+    footer {
+        height: 86px;
+    }
+
+    .logo-text {
+        display: none;
+    }
+
+    .logo-no-text {
+        display: block;
+        height: 40px;
+    }
+
+    .sozial-logo {
+    width: 32px;
+    height: 32px;
+    }
+}
